@@ -31,4 +31,4 @@ senha: 123456
 - `PUT /transactions/:id` atualiza transacao.
 - `DELETE /transactions/:id` exclui transacao.
 
-As validacoes retornam `400` com `error: "Dados invalidos"` e a lista `details`.
+As validacoes retornam `400` com `error: "Dados inválidos"` e a lista `details`.
